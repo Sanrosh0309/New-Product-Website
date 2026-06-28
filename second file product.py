@@ -1,5 +1,5 @@
 print ('Hello Dost, welcome to my website.')
-print ("enter the product below")
+print ("check new product below - search your product")
 
 product = input('Enter product name: ')
 
